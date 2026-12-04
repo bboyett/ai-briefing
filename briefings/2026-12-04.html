@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Briefing — December 04, 2026</title>
+  <meta name="description" content="Your daily AI news digest for December 04, 2026, featuring stories from TechCrunch AI, TechRadar, NYT Technology, MIT Technology Review, Wired, Ars Technica AI, Bloomberg Technology, Fox Business Technology, The Verge, Silicon Valley News, Hacker News.">
+  <style>
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=IBM+Plex+Sans:wght@300;400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink:    #1a1410;
+  --paper:  #f7f3ec;
+  --cream:  #ede8df;
+  --accent: #c0392b;
+  --muted:  #7a6f65;
+  --rule:   #c8bfb0;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.page-wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+.topnav {
+  display: flex;
+  gap: 24px;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 20px;
+  margin-bottom: 40px;
+}
+.topnav a { color: var(--muted); }
+.topnav a:hover { color: var(--accent); text-decoration: none; }
+.topnav a.active { color: var(--ink); font-weight: 500; }
+
+.masthead { margin-bottom: 48px; }
+.masthead-label {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.masthead h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 6vw, 52px);
+  font-weight: 700;
+  line-height: 1.1;
+}
+.masthead-rule {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 20px 0;
+  color: var(--accent);
+  font-size: 18px;
+}
+.masthead-rule::before,
+.masthead-rule::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--rule);
+}
+
+.footer {
+  text-align: center;
+  padding-top: 40px;
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 0.05em;
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+}
+
+
+.masthead { text-align: center; }
+
+.paywall-badge {
+  display: inline-block;
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 4px;
+  letter-spacing: 0.03em;
+}
+
+.toc {
+  background: var(--cream);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 20px 24px;
+  margin-bottom: 48px;
+}
+.toc-title {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.toc ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.toc a { font-size: 14px; border-bottom: 1px dotted var(--rule); }
+.toc a:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
+
+.source { margin-bottom: 48px; padding-bottom: 48px; border-bottom: 1px solid var(--rule); }
+.source:last-of-type { border-bottom: none; }
+
+.source-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.source-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+}
+.source-rule { height: 2px; margin-bottom: 20px; }
+.source-link { font-size: 12px; color: var(--muted); }
+.source-link:hover { color: var(--accent); text-decoration: none; }
+
+.story { margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px dotted var(--rule); }
+.story:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+.story-title { font-size: 16px; font-weight: 500; line-height: 1.4; transition: color 0.15s; }
+.story-link:hover .story-title { color: var(--accent); }
+.excerpt { font-size: 14px; color: var(--muted); margin-top: 6px; line-height: 1.55; }
+  </style>
+</head>
+<body>
+<div class="page-wrap">
+  <nav class="topnav"><a href="../index.html" class="active">All Briefings</a><a href="../sources.html" class="">Sources</a><a href="../blog/index.html" class="">Blog</a><a href="../search.html" class="">Search</a></nav>
+
+  <header class="masthead">
+    <p class="masthead-label">Daily AI Briefing</p>
+    <h1>December 04, 2026</h1>
+    <div class="masthead-rule">✦</div>
+  </header>
+
+  <nav class="toc">
+    <p class="toc-title">In this issue</p>
+    <ul><li><a href="#techcrunch">TechCrunch AI</a></li><li><a href="#techradar">TechRadar</a></li><li><a href="#nyt">NYT Technology</a></li><li><a href="#mit">MIT Technology Review</a></li><li><a href="#wired">Wired</a></li><li><a href="#arstechnica">Ars Technica AI</a></li><li><a href="#bloomberg">Bloomberg Technology</a></li><li><a href="#foxbusiness">Fox Business Technology</a></li><li><a href="#verge">The Verge</a></li><li><a href="#siliconvalley">Silicon Valley News</a></li><li><a href="#hackernews">Hacker News</a></li></ul>
+  </nav>
+
+  
+        <section class="source" id="techcrunch">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#2c3e6b">TechCrunch AI</h2>
+            <a class="source-link" href="../sources/techcrunch.html">View all →</a>
+          </div>
+          
+          <div class="source-rule" style="background:#2c3e6b"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/" target="_blank" rel="noopener">
+                <h3 class="story-title">Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</h3>
+              </a>
+              <p class="excerpt">Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/" target="_blank" rel="noopener">
+                <h3 class="story-title">The biggest obstacle to runaway AI is paying for compute</h3>
+              </a>
+              <p class="excerpt">A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/" target="_blank" rel="noopener">
+                <h3 class="story-title">Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate</h3>
+              </a>
+              <p class="excerpt">Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/" target="_blank" rel="noopener">
+                <h3 class="story-title">Jensen Huang lied to Congress and should be prosecuted, Warren says</h3>
+              </a>
+              <p class="excerpt">The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/" target="_blank" rel="noopener">
+                <h3 class="story-title">Vibe-coding startups look to advertising for growth, but spam risks loom</h3>
+              </a>
+              <p class="excerpt">Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/" target="_blank" rel="noopener">
+                <h3 class="story-title">The most important indicator in AI hasn’t turned red yet</h3>
+              </a>
+              <p class="excerpt">Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.</p>
+            </article></div>
+        </section>
+        <section class="source" id="techradar">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#0057a8">TechRadar</h2>
+            <a class="source-link" href="../sources/techradar.html">View all →</a>
+          </div>
+          
+          <div class="source-rule" style="background:#0057a8"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://www.techradar.com/pro/digitalocean-vps-hosting-review" target="_blank" rel="noopener">
+                <h3 class="story-title">DigitalOcean VPS hosting review</h3>
+              </a>
+              <p class="excerpt">DigitalOcean remains one of the most approachable cloud platforms for developers, startups, and small technical teams.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.techradar.com/pro/security/doordash-confirms-data-breach-following-ai-powered-cyberattack-customers-and-contractor-information-reportedly-hit" target="_blank" rel="noopener">
+                <h3 class="story-title">DoorDash confirms data breach following AI-powered cyberattack — customers and contractor information reportedly hit</h3>
+              </a>
+              <p class="excerpt">DoorDash customers and Dashers lost some of their contact information to criminals who are keeping quiet about it, for now.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.techradar.com/pro/security/nvidia-reportedly-hit-by-another-data-breach-but-its-bosses-apparently-arent-that-bothered" target="_blank" rel="noopener">
+                <h3 class="story-title">Nvidia reportedly hit by another data breach — but its bosses apparently aren't that bothered</h3>
+              </a>
+              <p class="excerpt">Inc Ransom claims to have nabbed more than 600GB of highly sensitive data, befored calling Nvidia bosses on the phone.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.techradar.com/gaming/gta-6-stylist-says-customization-choices-have-the-potential-to-extend-beyond-aesthetics-by-influencing-gameplay-decisions-and-hopefully-deepening-ones-emotional-ties-to-the-story" target="_blank" rel="noopener">
+                <h3 class="story-title">GTA 6 stylist says customization choices ‘have the potential to extend beyond aesthetics’ by ‘influencing gameplay decis</h3>
+              </a>
+              <p class="excerpt">Grand Theft Auto 6 stylist Jillian Carr has explained how the game's customization features deepen the player's experience.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.techradar.com/vpn/vpn-privacy-security/surfshark-strikes-back-against-laligas-blocking-order-says-league-never-reached-out-directly" target="_blank" rel="noopener">
+                <h3 class="story-title">Surfshark strikes back against LaLiga's blocking order, says league never reached out directly</h3>
+              </a>
+              <p class="excerpt">Surfshark tells TechRadar that LaLiga never contacted it directly before pushing to add four major VPNs to an EU piracy watch list, as new filings challenge the Spanish football league's complaint.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.techradar.com/ai-platforms-assistants/people-are-now-paying-real-artists-to-recreate-ai-generated-art-welcome-to-the-strange-new-world-of-human-washing" target="_blank" rel="noopener">
+                <h3 class="story-title">People are now paying real artists to recreate AI-generated art</h3>
+              </a>
+              <p class="excerpt">From AI-generated images turned into oil paintings to Suno tracks recorded by real musicians, why are people paying for human creativity after embracing AI?</p>
+            </article></div>
+        </section>
+        <section class="source" id="nyt">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#2c2c2c">NYT Technology</h2>
+            <a class="source-link" href="../sources/nyt.html">View all →</a>
+          </div>
+          <span class="paywall-badge">🔒 Subscription may be required</span>
+          <div class="source-rule" style="background:#2c2c2c"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html" target="_blank" rel="noopener">
+                <h3 class="story-title">Nvidia’s Future Is One of Unrelenting Scrutiny</h3>
+              </a>
+              <p class="excerpt">Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html" target="_blank" rel="noopener">
+                <h3 class="story-title">Scams, Lawsuits and Data Centers: The Man Married to Alice Huang</h3>
+              </a>
+              <p class="excerpt">Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html" target="_blank" rel="noopener">
+                <h3 class="story-title">Taiwan Chip Giant’s U.S. Factory In Spotlight Amid Global A.I. Contest</h3>
+              </a>
+              <p class="excerpt">President Trump plans to visit the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips, on Friday.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html" target="_blank" rel="noopener">
+                <h3 class="story-title">Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?</h3>
+              </a>
+              <p class="excerpt">The latest Apple Watch and a new Amazon bracelet use A.I. software to overhear and recap everyday chitchat. In our tests, it unnerved people around us.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.nytimes.com/2026/12/04/podcasts/hardfork-ai-wingman-dating.html" target="_blank" rel="noopener">
+                <h3 class="story-title">Can A.I. Help You Get a Second Date?</h3>
+              </a>
+              <p class="excerpt">“Perhaps Claude’s first advice should have been, ‘Don’t record these women without telling them that you’re recording them.’”</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html" target="_blank" rel="noopener">
+                <h3 class="story-title">The Public Interrogation of Jensen Huang</h3>
+              </a>
+              <p class="excerpt">Huang, the reinstated chief executive of Nvidia, faced about three hours of fierce questioning. Here’s what happened.</p>
+            </article></div>
+        </section>
+        <section class="source" id="mit">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#8b0000">MIT Technology Review</h2>
+            <a class="source-link" href="../sources/mit.html">View all →</a>
+          </div>
+          <span class="paywall-badge">🔒 Subscription may be required</span>
+          <div class="source-rule" style="background:#8b0000"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/" target="_blank" rel="noopener">
+                <h3 class="story-title">The Download: Air-breathing satellites and AI’s drug industry takeover</h3>
+              </a>
+              <p class="excerpt">This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Air-breathing engines are in a race for the lowest Earth orbits An international r</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/" target="_blank" rel="noopener">
+                <h3 class="story-title">Here’s how AI is hijacking the drug industry from the inside</h3>
+              </a>
+              <p class="excerpt">In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the captain now.” Lately, Anthropic, the frontier AI lab that went public in </p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/" target="_blank" rel="noopener">
+                <h3 class="story-title">Air-breathing engines are in a race for the lowest Earth orbits</h3>
+              </a>
+              <p class="excerpt">An international race is on for dominion over very low Earth orbit, the region of space closest to our planet’s atmosphere. Multiple teams are working on technology that will allow satellites to remain in this orbit for </p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/" target="_blank" rel="noopener">
+                <h3 class="story-title">Rethinking governance for AI at scale</h3>
+              </a>
+              <p class="excerpt">The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully d</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/" target="_blank" rel="noopener">
+                <h3 class="story-title">Building for two complementary modes of AI work</h3>
+              </a>
+              <p class="excerpt">To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/" target="_blank" rel="noopener">
+                <h3 class="story-title">The Download: A renewables power couple and encryption alarm bells</h3>
+              </a>
+              <p class="excerpt">This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership </p>
+            </article></div>
+        </section>
+        <section class="source" id="wired">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#1a1a1a">Wired</h2>
+            <a class="source-link" href="../sources/wired.html">View all →</a>
+          </div>
+          
+          <div class="source-rule" style="background:#1a1a1a"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/" target="_blank" rel="noopener">
+                <h3 class="story-title">AI Toys Are Facing Extinction This Christmas</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/" target="_blank" rel="noopener">
+                <h3 class="story-title">AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.wired.com/story/jensen-huangs-story-keeps-changing/" target="_blank" rel="noopener">
+                <h3 class="story-title">Jensen Huang’s Story Keeps Changing</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/" target="_blank" rel="noopener">
+                <h3 class="story-title">That Dystopian AI Breakup Service Is Actually a Marketing Stunt</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/" target="_blank" rel="noopener">
+                <h3 class="story-title">New Human Rights Complaint Targets OpenAI’s Emissions</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/" target="_blank" rel="noopener">
+                <h3 class="story-title">Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)</h3>
+              </a>
+              
+            </article></div>
+        </section>
+        <section class="source" id="arstechnica">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#cc0000">Ars Technica AI</h2>
+            <a class="source-link" href="../sources/arstechnica.html">View all →</a>
+          </div>
+          
+          <div class="source-rule" style="background:#cc0000"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/" target="_blank" rel="noopener">
+                <h3 class="story-title">Ars Live: How to make sure AI benefits society</h3>
+              </a>
+              <p class="excerpt">Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/" target="_blank" rel="noopener">
+                <h3 class="story-title">Amazon tightens safety rules after AI toys teach kids about knives and sex</h3>
+              </a>
+              <p class="excerpt">Chatbot-powered toys need "pre-approval," content filtering before being sold.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/" target="_blank" rel="noopener">
+                <h3 class="story-title">Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing</h3>
+              </a>
+              <p class="excerpt">Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/" target="_blank" rel="noopener">
+                <h3 class="story-title">Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost</h3>
+              </a>
+              <p class="excerpt">Google's voice models are finally getting the Gemini 4 treatment.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/" target="_blank" rel="noopener">
+                <h3 class="story-title">Forget the hyperbole. Here's what Anthropic's encryption paper really means.</h3>
+              </a>
+              <p class="excerpt">New algorithm is wildly impractical. Here's why it matters anyway.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/" target="_blank" rel="noopener">
+                <h3 class="story-title">February's Steam Next Fest is canceled as Valve is swamped by AI slop</h3>
+              </a>
+              <p class="excerpt">Platform review process can't keep up with "the recent substantial increase in games."</p>
+            </article></div>
+        </section>
+        <section class="source" id="bloomberg">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#1b1464">Bloomberg Technology</h2>
+            <a class="source-link" href="../sources/bloomberg.html">View all →</a>
+          </div>
+          <span class="paywall-badge">🔒 Subscription may be required</span>
+          <div class="source-rule" style="background:#1b1464"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://www.bloomberg.com/news/videos/2026-12-04/power-on-meta-s-design-chief-on-the-new-muse-charm" target="_blank" rel="noopener">
+                <h3 class="story-title">Power On: Meta’s Design Chief on the New Muse Charm</h3>
+              </a>
+              <p class="excerpt">On this episode of the Power On podcast, Meta Chief Design Officer Alan Dye joins Mark Gurman to discuss the Muse Charm designed around a very personalized AI agent. (Source: Bloomberg)</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.bloomberg.com/news/articles/2026-12-04/ebay-to-remove-100-million-gamestop-auction-citing-violation" target="_blank" rel="noopener">
+                <h3 class="story-title">EBay Removes $100 Million GameStop Auction Over Policy Violation</h3>
+              </a>
+              <p class="excerpt">EBay Inc. said it will remove an auction of vintage video-game memorabilia posted Wednesday by GameStop Corp., citing an unspecified “policy violation,” ending the process after it had quickly attracted bids as high as $</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.bloomberg.com/news/videos/2026-12-04/ai-fears-shake-crypto-oil-extends-declines-video" target="_blank" rel="noopener">
+                <h3 class="story-title">Crypto Space "Melting" as AI Fears Shake Bitcoin</h3>
+              </a>
+              <p class="excerpt">Bitcoin extended its sharp decline as fears over the threat posed by advances in artificial intelligence and quantum computing to digital asset security intensified a broader cryptocurrency rout. The weakness in digital </p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo" target="_blank" rel="noopener">
+                <h3 class="story-title">OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO</h3>
+              </a>
+              <p class="excerpt">OpenAI is pushing staff to prioritize efforts that grow revenue in the near-term rather than on increasing its user base, according to a memo to employees on Thursday, which outlines a plan to bolster its financials ahea</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-open-interest-12-4-2026-video" target="_blank" rel="noopener">
+                <h3 class="story-title">US Jobs Shock, AI Trade Rattles Markets</h3>
+              </a>
+              <p class="excerpt">Get a jump start on the US trading day with Dani Burger on "Bloomberg Open Interest." A stunning jobs miss. The US economy loses 6,000 jobs, raising fresh questions about the Fed’s next move. White House National Economi</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-tech-12-04-2026-video" target="_blank" rel="noopener">
+                <h3 class="story-title">Nvidia Shares Slide as Huang Faces Mounting Scrutiny</h3>
+              </a>
+              <p class="excerpt">Bloomberg's Ed Ludlow examines the mounting pressure on Nvidia shares following reports of a delayed regulatory filing and news of slowing momentum at OpenAI that have hit the wider tech trade. Plus, the fallout for Nvid</p>
+            </article></div>
+        </section>
+        <section class="source" id="foxbusiness">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#003366">Fox Business Technology</h2>
+            <a class="source-link" href="../sources/foxbusiness.html">View all →</a>
+          </div>
+          
+          <div class="source-rule" style="background:#003366"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://www.foxbusiness.com/technology/meta-feds-target-west-african-sextortion-networks-tech-giant-removes-over-1-8m-accounts" target="_blank" rel="noopener">
+                <h3 class="story-title">Meta and feds target West African sextortion networks as tech giant removes over 1.8M accounts</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.foxbusiness.com/technology/major-tech-companies-urge-immediate-action-following-alarming-nsa-advisory" target="_blank" rel="noopener">
+                <h3 class="story-title">Major tech companies urge immediate action following alarming NSA advisory</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.foxbusiness.com/technology/parents-file-lawsuit-seeking-block-googles-ai-tools-school-systems" target="_blank" rel="noopener">
+                <h3 class="story-title">Parents file lawsuit seeking to block Google's AI tools in school systems</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.foxbusiness.com/technology/faa-contractor-confirms-cause-nationwide-ground-stop" target="_blank" rel="noopener">
+                <h3 class="story-title">FAA contractor confirms cause of nationwide ground stop</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.foxbusiness.com/technology/apple-pulls-chinese-developed-ai-chatbot-from-app-store-over-reports-sexual-messages-kids" target="_blank" rel="noopener">
+                <h3 class="story-title">Apple pulls Chinese-developed AI chatbot from App Store over reports of sexual messages to kids</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.foxbusiness.com/technology/amazon-delivery-drone-crashes-onto-garage-after-hitting-cable" target="_blank" rel="noopener">
+                <h3 class="story-title">Amazon delivery drone crashes onto garage after hitting cable</h3>
+              </a>
+              
+            </article></div>
+        </section>
+        <section class="source" id="verge">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#1a5c3a">The Verge</h2>
+            <a class="source-link" href="../sources/verge.html">View all →</a>
+          </div>
+          
+          <div class="source-rule" style="background:#1a5c3a"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth" target="_blank" rel="noopener">
+                <h3 class="story-title">Trump is flip-flopping on Jensen Huang — or is he?</h3>
+              </a>
+              <p class="excerpt">President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the heari</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach" target="_blank" rel="noopener">
+                <h3 class="story-title">DoorDash systems were hacked using ‘automated AI tools’</h3>
+              </a>
+              <p class="excerpt">DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems u</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat" target="_blank" rel="noopener">
+                <h3 class="story-title">AI video can now reframe reality, making it harder than ever to tell what’s real</h3>
+              </a>
+              <p class="excerpt">AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The la</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress" target="_blank" rel="noopener">
+                <h3 class="story-title">Silicon Valley, is this your king?</h3>
+              </a>
+              <p class="excerpt">You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiate</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors" target="_blank" rel="noopener">
+                <h3 class="story-title">Rumors of the encryption AI apocalypse keep coming</h3>
+              </a>
+              <p class="excerpt">The warnings have become dire. "Do not ignore this. Do not underestimate it," Cloudflare CEO Matthew Prince wrote on X. "hearing … it's probably over for [Bitcoin]," read a popular X post. More advanced encryption standa</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate" target="_blank" rel="noopener">
+                <h3 class="story-title">OpenAI slapped with a human rights complaint over its climate pollution</h3>
+              </a>
+              <p class="excerpt">OpenAI is failing to prevent "human rights harms" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint ma</p>
+            </article></div>
+        </section>
+        <section class="source" id="siliconvalley">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#2e7d32">Silicon Valley News</h2>
+            <a class="source-link" href="../sources/siliconvalley.html">View all →</a>
+          </div>
+          
+          <div class="source-rule" style="background:#2e7d32"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://www.siliconvalley.com/2026/11/30/tech-mountain-view-property-office-build-nonprofit-develop-real-estate/" target="_blank" rel="noopener">
+                <h3 class="story-title">Building in foreclosed Mountain View tech campus lands religious nonprofit as buyer</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.siliconvalley.com/2026/11/25/store-san-jose-valley-fair-property-shop-food-dine-retail-economy-jobs/" target="_blank" rel="noopener">
+                <h3 class="story-title">New merchants arrive at Valley Fair as San Jose mall preps for holidays</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.siliconvalley.com/2026/11/25/google-property-tech-economy-office-real-estate-build-jobs-sunnyvale-ai/" target="_blank" rel="noopener">
+                <h3 class="story-title">Google expands again with purchase of two big Sunnyvale tech buildings</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.siliconvalley.com/2026/11/23/hotel-berkeley-loan-property-build-economy-travel-real-estate-develop/" target="_blank" rel="noopener">
+                <h3 class="story-title">Investors buy Berkeley hotel through auction in end to loan failure saga</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.siliconvalley.com/2026/11/19/anthropic-ipo-bay-area-economy/" target="_blank" rel="noopener">
+                <h3 class="story-title">Anthropic’s IPO could make thousands of employees millionaires. Who else stands to gain?</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.siliconvalley.com/2026/11/16/hotel-oakland-economy-build-loan-develop-property-real-estate-travel/" target="_blank" rel="noopener">
+                <h3 class="story-title">Oakland hotel near airport tumbles into loan default</h3>
+              </a>
+              
+            </article></div>
+        </section>
+        <section class="source" id="hackernews">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#ff6600">Hacker News</h2>
+            <a class="source-link" href="../sources/hackernews.html">View all →</a>
+          </div>
+          
+          <div class="source-rule" style="background:#ff6600"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://an.dywa.ng/ecc.html" target="_blank" rel="noopener">
+                <h3 class="story-title">Did AI rediscover a cryptographic attack NSA had known since 2015?</h3>
+              </a>
+              <p class="excerpt">Comments</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://spectrum.ieee.org/anthropic-ipo-security" target="_blank" rel="noopener">
+                <h3 class="story-title">Claude still falls for old jailbreak exploits</h3>
+              </a>
+              <p class="excerpt">Comments</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/" target="_blank" rel="noopener">
+                <h3 class="story-title">Rare books destroyed in freakish truck crash, upending Oakland man's future</h3>
+              </a>
+              <p class="excerpt">Comments</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://cleanyour.tv" target="_blank" rel="noopener">
+                <h3 class="story-title">CleanYourTV: Remove Ads and Bloat from Android TV and Google TV</h3>
+              </a>
+              <p class="excerpt">Comments</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/" target="_blank" rel="noopener">
+                <h3 class="story-title">Our next chapter: Thunderbird Technologies Corporation</h3>
+              </a>
+              <p class="excerpt">Comments</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/" target="_blank" rel="noopener">
+                <h3 class="story-title">Darling: Steam, WebKit and the Road to Mac OS 9</h3>
+              </a>
+              <p class="excerpt">Comments</p>
+            </article></div>
+        </section>
+
+  <footer class="footer">
+    Generated automatically on December 04, 2026 · Your Daily AI Briefing
+  </footer>
+</div>
+</body>
+</html>
