@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Briefing — December 17, 2026</title>
+  <meta name="description" content="Your daily AI news digest for December 17, 2026, featuring stories from TechCrunch AI, TechRadar, NYT Technology, MIT Technology Review, Wired, Ars Technica AI, Bloomberg Technology, Fox Business Technology, The Verge, Silicon Valley News, Hacker News.">
+  <style>
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=IBM+Plex+Sans:wght@300;400;500&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --ink:    #1a1410;
+  --paper:  #f7f3ec;
+  --cream:  #ede8df;
+  --accent: #c0392b;
+  --muted:  #7a6f65;
+  --rule:   #c8bfb0;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'IBM Plex Sans', sans-serif;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.page-wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 48px 24px 80px;
+}
+
+.topnav {
+  display: flex;
+  gap: 24px;
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 20px;
+  margin-bottom: 40px;
+}
+.topnav a { color: var(--muted); }
+.topnav a:hover { color: var(--accent); text-decoration: none; }
+.topnav a.active { color: var(--ink); font-weight: 500; }
+
+.masthead { margin-bottom: 48px; }
+.masthead-label {
+  font-size: 11px;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.masthead h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 6vw, 52px);
+  font-weight: 700;
+  line-height: 1.1;
+}
+.masthead-rule {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 20px 0;
+  color: var(--accent);
+  font-size: 18px;
+}
+.masthead-rule::before,
+.masthead-rule::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--rule);
+}
+
+.footer {
+  text-align: center;
+  padding-top: 40px;
+  font-size: 12px;
+  color: var(--muted);
+  letter-spacing: 0.05em;
+  border-top: 1px solid var(--rule);
+  margin-top: 60px;
+}
+
+
+.masthead { text-align: center; }
+
+.paywall-badge {
+  display: inline-block;
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 4px;
+  letter-spacing: 0.03em;
+}
+
+.toc {
+  background: var(--cream);
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  padding: 20px 24px;
+  margin-bottom: 48px;
+}
+.toc-title {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.toc ul { list-style: none; display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.toc a { font-size: 14px; border-bottom: 1px dotted var(--rule); }
+.toc a:hover { color: var(--accent); border-color: var(--accent); text-decoration: none; }
+
+.source { margin-bottom: 48px; padding-bottom: 48px; border-bottom: 1px solid var(--rule); }
+.source:last-of-type { border-bottom: none; }
+
+.source-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.source-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+}
+.source-rule { height: 2px; margin-bottom: 20px; }
+.source-link { font-size: 12px; color: var(--muted); }
+.source-link:hover { color: var(--accent); text-decoration: none; }
+
+.story { margin-bottom: 20px; padding-bottom: 20px; border-bottom: 1px dotted var(--rule); }
+.story:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+.story-title { font-size: 16px; font-weight: 500; line-height: 1.4; transition: color 0.15s; }
+.story-link:hover .story-title { color: var(--accent); }
+.excerpt { font-size: 14px; color: var(--muted); margin-top: 6px; line-height: 1.55; }
+  </style>
+</head>
+<body>
+<div class="page-wrap">
+  <nav class="topnav"><a href="../index.html" class="active">All Briefings</a><a href="../sources.html" class="">Sources</a><a href="../blog/index.html" class="">Blog</a><a href="../search.html" class="">Search</a></nav>
+
+  <header class="masthead">
+    <p class="masthead-label">Daily AI Briefing</p>
+    <h1>December 17, 2026</h1>
+    <div class="masthead-rule">✦</div>
+  </header>
+
+  <nav class="toc">
+    <p class="toc-title">In this issue</p>
+    <ul><li><a href="#techcrunch">TechCrunch AI</a></li><li><a href="#techradar">TechRadar</a></li><li><a href="#nyt">NYT Technology</a></li><li><a href="#mit">MIT Technology Review</a></li><li><a href="#wired">Wired</a></li><li><a href="#arstechnica">Ars Technica AI</a></li><li><a href="#bloomberg">Bloomberg Technology</a></li><li><a href="#foxbusiness">Fox Business Technology</a></li><li><a href="#verge">The Verge</a></li><li><a href="#siliconvalley">Silicon Valley News</a></li><li><a href="#hackernews">Hacker News</a></li></ul>
+  </nav>
+
+  
+        <section class="source" id="techcrunch">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#2c3e6b">TechCrunch AI</h2>
+            <a class="source-link" href="../sources/techcrunch.html">View all →</a>
+          </div>
+          
+          <div class="source-rule" style="background:#2c3e6b"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/" target="_blank" rel="noopener">
+                <h3 class="story-title">Pocket says it has sold 600k devices as it preps to launch an agent for work automation</h3>
+              </a>
+              <p class="excerpt">Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/" target="_blank" rel="noopener">
+                <h3 class="story-title">Frontier labs aren’t opening up AI chatbots for user safety testing</h3>
+              </a>
+              <p class="excerpt">AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/" target="_blank" rel="noopener">
+                <h3 class="story-title">Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’</h3>
+              </a>
+              <p class="excerpt">Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/" target="_blank" rel="noopener">
+                <h3 class="story-title">How Higgsfield built a fast-growing business around AI video</h3>
+              </a>
+              <p class="excerpt">Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/" target="_blank" rel="noopener">
+                <h3 class="story-title">Meta’s Muse can now make images and videos, so brace for holiday AI slop</h3>
+              </a>
+              <p class="excerpt">Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/" target="_blank" rel="noopener">
+                <h3 class="story-title">Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive</h3>
+              </a>
+              <p class="excerpt">Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own</p>
+            </article></div>
+        </section>
+        <section class="source" id="techradar">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#0057a8">TechRadar</h2>
+            <a class="source-link" href="../sources/techradar.html">View all →</a>
+          </div>
+          
+          <div class="source-rule" style="background:#0057a8"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://www.techradar.com/audio/spotify/finally-a-music-feature-that-isnt-ai-spotifys-local-files-upgrade-is-a-great-new-perk-and-a-key-reason-to-stick-with-streaming-in-2027" target="_blank" rel="noopener">
+                <h3 class="story-title">Spotify's finally taken a break from AI-related perks to let you upload and share old audio files — and I love it</h3>
+              </a>
+              <p class="excerpt">'And, KICK!': that 2012 musical number you recorded with voice notes to help you remember the blocking is going to cheer up the whole ex-cast on Spotify.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.techradar.com/ai-platforms-assistants/google-agrees-to-pay-a-record-usd1-billion-and-let-schools-turn-off-ai-in-search-but-why-cant-the-rest-of-us-do-the-same" target="_blank" rel="noopener">
+                <h3 class="story-title">Google's $1 billion AI settlement has left users wanting to turn off AI too</h3>
+              </a>
+              <p class="excerpt">Google is letting schools and parents opt out of AI features in Search, and now everyday users who want the same freedom.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.techradar.com/entertainment/football/fleetwood-vs-everton-free-carabao-cup-2026-27-quarter-final" target="_blank" rel="noopener">
+                <h3 class="story-title">How to watch Fleetwood vs Everton: Free live streams, TV channels & kick-off time for Carabao Cup 2026/27 quarter-final</h3>
+              </a>
+              <p class="excerpt">Here's how you can watch Fleetwood vs Everton in the Carabao Cup 2026/27 quarter-final online from anywhere, with TV channels and full broadcast details.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.techradar.com/pro/security/hackers-hide-malware-in-hugging-face-ai-models-to-gain-remote-access-to-victims-computers-experts-warn-users-to-check-every-pickle-file-you-download-from-a-third-party-before-loading-it" target="_blank" rel="noopener">
+                <h3 class="story-title">Hackers hide malware in Hugging Face AI models to gain remote access to victims' computers — experts warn users to 'chec</h3>
+              </a>
+              <p class="excerpt">Pickles are bad for you, and you should probably avoid them. Go for safetensors instead, whenever it's an option.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.techradar.com/gaming/sam-slater-says-composing-saros-is-much-more-explorative-and-emotional-compared-to-battlefield-2042-which-has-much-less-narrative-and-world-building-its-a-completely-different-world" target="_blank" rel="noopener">
+                <h3 class="story-title">Sam Slater says composing Saros is ‘much more explorative’ and ‘emotional’ compared to Battlefield 2042, which has ‘much</h3>
+              </a>
+              <p class="excerpt">Saros composer Sam Slater has explained how writing music for Housemarque's action-adventure game compares to Battlefield 2042, which has "much less narrative."</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs" target="_blank" rel="noopener">
+                <h3 class="story-title">Meta is bringing in AI token budgets for its employees as it tries to rein in huge costs</h3>
+              </a>
+              <p class="excerpt">After previously actively encouraging workers to use AI, Meta is now set to implement token restrictions as costs skyrocket.</p>
+            </article></div>
+        </section>
+        <section class="source" id="nyt">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#2c2c2c">NYT Technology</h2>
+            <a class="source-link" href="../sources/nyt.html">View all →</a>
+          </div>
+          <span class="paywall-badge">🔒 Subscription may be required</span>
+          <div class="source-rule" style="background:#2c2c2c"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html" target="_blank" rel="noopener">
+                <h3 class="story-title">Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’</h3>
+              </a>
+              <p class="excerpt">With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html" target="_blank" rel="noopener">
+                <h3 class="story-title">Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns</h3>
+              </a>
+              <p class="excerpt">The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html" target="_blank" rel="noopener">
+                <h3 class="story-title">States Sue A.I. Companies Over ‘Ultrahazardous Activity’</h3>
+              </a>
+              <p class="excerpt">A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html" target="_blank" rel="noopener">
+                <h3 class="story-title">How Hackers Are Stealing Your Deepest Secrets</h3>
+              </a>
+              <p class="excerpt">They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html" target="_blank" rel="noopener">
+                <h3 class="story-title">Congress Sends Bill Banning Chinese Cars to Trump</h3>
+              </a>
+              <p class="excerpt">The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.nytimes.com/2026/12/17/technology/alice-huang-kang-wei-indictments-nvidia-lutnick.html" target="_blank" rel="noopener">
+                <h3 class="story-title">Lutnick Says Indictment Coming for Alice Huang Over Nvidia Scandal</h3>
+              </a>
+              <p class="excerpt">During a Senate hearing, the commerce department secretary said that the Justice Department would soon indict the woman at the center of a scandal embroiling Nvidia as well as her associate.</p>
+            </article></div>
+        </section>
+        <section class="source" id="mit">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#8b0000">MIT Technology Review</h2>
+            <a class="source-link" href="../sources/mit.html">View all →</a>
+          </div>
+          <span class="paywall-badge">🔒 Subscription may be required</span>
+          <div class="source-rule" style="background:#8b0000"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/" target="_blank" rel="noopener">
+                <h3 class="story-title">The Download: AI’s year in 10 charts and China’s grip on rare earths</h3>
+              </a>
+              <p class="excerpt">This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/" target="_blank" rel="noopener">
+                <h3 class="story-title">Why is the world so worried about China’s control of rare earths?</h3>
+              </a>
+              <p class="excerpt">Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/" target="_blank" rel="noopener">
+                <h3 class="story-title">These 10 charts show what changed in AI in 2026</h3>
+              </a>
+              <p class="excerpt">It’s been a crazy year for AI.  The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.  At the same time, the AI boom con</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/" target="_blank" rel="noopener">
+                <h3 class="story-title">The Download: The internet’s bot takeover and introducing AI @ Work</h3>
+              </a>
+              <p class="excerpt">This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Bots have taken over the internet. The data confirms it.  The internet has never b</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/" target="_blank" rel="noopener">
+                <h3 class="story-title">Bots have taken over the internet. The data confirms it</h3>
+              </a>
+              <p class="excerpt">The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time.  That’s the headline finding from the latest yearly review p</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/" target="_blank" rel="noopener">
+                <h3 class="story-title">Modernizing enterprise infrastructure for AI</h3>
+              </a>
+              <p class="excerpt">For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that s</p>
+            </article></div>
+        </section>
+        <section class="source" id="wired">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#1a1a1a">Wired</h2>
+            <a class="source-link" href="../sources/wired.html">View all →</a>
+          </div>
+          
+          <div class="source-rule" style="background:#1a1a1a"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/" target="_blank" rel="noopener">
+                <h3 class="story-title">Anthropic Wants to Solve Biology. It Needs Scientists’ Help</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/" target="_blank" rel="noopener">
+                <h3 class="story-title">Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/" target="_blank" rel="noopener">
+                <h3 class="story-title">These Couples Therapists Think AI Can Help Solve Your Relationship Crisis</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/" target="_blank" rel="noopener">
+                <h3 class="story-title">My AI Agents Are Starting to Anticipate My Needs, and I’m Scared</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/" target="_blank" rel="noopener">
+                <h3 class="story-title">Meta’s Big Data Center Push Is Off to a Rocky Start</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/" target="_blank" rel="noopener">
+                <h3 class="story-title">‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal</h3>
+              </a>
+              
+            </article></div>
+        </section>
+        <section class="source" id="arstechnica">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#cc0000">Ars Technica AI</h2>
+            <a class="source-link" href="../sources/arstechnica.html">View all →</a>
+          </div>
+          
+          <div class="source-rule" style="background:#cc0000"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/" target="_blank" rel="noopener">
+                <h3 class="story-title">Open models had a moment this year: Here's what you need to know about them.</h3>
+              </a>
+              <p class="excerpt">Experts explain why open models don’t work quite like open source software.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/" target="_blank" rel="noopener">
+                <h3 class="story-title">Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools</h3>
+              </a>
+              <p class="excerpt">US tech firms found Russian recruiters using their AI and social media tools.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/" target="_blank" rel="noopener">
+                <h3 class="story-title">Google’s hard stance on AI search in schools just cost it $1 billion</h3>
+              </a>
+              <p class="excerpt">FTC gets Google to cave to parents’ demands on AI search in schools.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/" target="_blank" rel="noopener">
+                <h3 class="story-title">ChatGPT helped a man fight Airbnb. But his use of AI could cost him.</h3>
+              </a>
+              <p class="excerpt">Kansas man fighting Airbnb faces sanctions over his AI use.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/" target="_blank" rel="noopener">
+                <h3 class="story-title">Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers</h3>
+              </a>
+              <p class="excerpt">The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/" target="_blank" rel="noopener">
+                <h3 class="story-title">Google announces Lyria 4 music AI with more "creative control"</h3>
+              </a>
+              <p class="excerpt">The DeepMind team believes Lyria 4 can be an element of your creative expression.</p>
+            </article></div>
+        </section>
+        <section class="source" id="bloomberg">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#1b1464">Bloomberg Technology</h2>
+            <a class="source-link" href="../sources/bloomberg.html">View all →</a>
+          </div>
+          <span class="paywall-badge">🔒 Subscription may be required</span>
+          <div class="source-rule" style="background:#1b1464"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate" target="_blank" rel="noopener">
+                <h3 class="story-title">Alice Huang to Be Indicted ‘Very Soon,’ Lutnick Tells Senate</h3>
+              </a>
+              <p class="excerpt">Commerce Secretary Howard Lutnick said he expects former Megaspeed International Pte executive Alice Huang, who played a central role in the Nvidia Corp. scandal, to be indicted “very soon.”</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.bloomberg.com/news/videos/2026-12-17/power-on-podcast-is-the-vision-pro-dead-video" target="_blank" rel="noopener">
+                <h3 class="story-title">End of the Road for Vision Pro? + Apple’s AI Features Delay | Power On with Mark Gurman</h3>
+              </a>
+              <p class="excerpt">Bloomberg’s Mark Gurman and Chris Welch discuss the uncertain future of Apple’s Vision Pro following major inventory shortages, dwindling consumer interest and a broader internal shift toward smart glasses. They also exp</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.bloomberg.com/news/articles/2026-12-17/gas-pipe-for-oracle-openai-new-mexico-data-center-wins-approval" target="_blank" rel="noopener">
+                <h3 class="story-title">Oracle-OpenAI Data Center’s Gas Pipeline Gets US Approval</h3>
+              </a>
+              <p class="excerpt">A natural gas pipeline needed to power a massive data center that Oracle Corp. plans to build for OpenAI in New Mexico won US approval on Thursday.</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing" target="_blank" rel="noopener">
+                <h3 class="story-title">Lutnick Defends Record on Chip Curbs in Fiery Start to Hearing</h3>
+              </a>
+              <p class="excerpt">Commerce Secretary Howard Lutnick struck a combative tone in defending his department’s efforts to enforce export restrictions on advanced AI chips, directing criticism away from President Donald Trump and toward the pre</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.bloomberg.com/news/articles/2026-12-17/-witcher-iv-makers-say-they-re-in-awe-of-gta-vi" target="_blank" rel="noopener">
+                <h3 class="story-title">‘Witcher IV’ Makers Say They’re in Awe of ‘GTA VI’</h3>
+              </a>
+              <p class="excerpt">Top directors discuss their plans for the open-world fantasy game, how they plan to innovate fromThe Witcher IIIandGTAinspirations</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war" target="_blank" rel="noopener">
+                <h3 class="story-title">Micron’s Stock Is Caught Between Hot Growth and AI ‘Tug-of-War’</h3>
+              </a>
+              <p class="excerpt">Micron Technology Inc. is expected to show strong growth when it reports its first-quarter results after the market close, yet investors don’t anticipate that lifting the shares out of a second-half rut.</p>
+            </article></div>
+        </section>
+        <section class="source" id="foxbusiness">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#003366">Fox Business Technology</h2>
+            <a class="source-link" href="../sources/foxbusiness.html">View all →</a>
+          </div>
+          
+          <div class="source-rule" style="background:#003366"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://www.foxbusiness.com/technology/google-agrees-allow-schools-turn-off-ai-features-1b-settlement" target="_blank" rel="noopener">
+                <h3 class="story-title">Google agrees to allow schools to turn off AI features in $1B settlement</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.foxbusiness.com/technology/fbi-meta-pull-plug-overseas-scam-compounds-targeting-americans-sweeping-global-crackdown" target="_blank" rel="noopener">
+                <h3 class="story-title">FBI, Meta pull plug on overseas scam compounds targeting Americans in sweeping global crackdown</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.foxbusiness.com/technology/why-americas-ai-advantage-over-china-could-suddenly-risk" target="_blank" rel="noopener">
+                <h3 class="story-title">Why America’s AI advantage over China could suddenly be at risk</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.foxbusiness.com/technology/cybercriminals-stole-3-3m-from-new-jersey-town-now-its-taxpayers-may-foot-bill" target="_blank" rel="noopener">
+                <h3 class="story-title">Cybercriminals stole $3.3M from a New Jersey town, and now its taxpayers may foot the bill</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.foxbusiness.com/technology/us-government-pushes-keep-america-lead-quantum-computing-cybersecurity-efforts" target="_blank" rel="noopener">
+                <h3 class="story-title">US government pushes to keep America in the lead on quantum computing and cybersecurity efforts</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.foxbusiness.com/technology/metas-instagram-facebook-whatsapp-hit-global-service-outage" target="_blank" rel="noopener">
+                <h3 class="story-title">Meta's Instagram, Facebook and WhatsApp hit by global service outage</h3>
+              </a>
+              
+            </article></div>
+        </section>
+        <section class="source" id="verge">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#1a5c3a">The Verge</h2>
+            <a class="source-link" href="../sources/verge.html">View all →</a>
+          </div>
+          
+          <div class="source-rule" style="background:#1a5c3a"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption" target="_blank" rel="noopener">
+                <h3 class="story-title">Signal’s Meredith Whittaker warns AI could end private messaging within two years</h3>
+              </a>
+              <p class="excerpt">Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law" target="_blank" rel="noopener">
+                <h3 class="story-title">Who’s responsible for what an AI agent does with your money? No one’s sure</h3>
+              </a>
+              <p class="excerpt">Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users </p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse" target="_blank" rel="noopener">
+                <h3 class="story-title">You can talk to Muse on Meta’s AI smart glasses now</h3>
+              </a>
+              <p class="excerpt">Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc" target="_blank" rel="noopener">
+                <h3 class="story-title">Google scraps plan to force schools to allow AI summaries to use search</h3>
+              </a>
+              <p class="excerpt">Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris </p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview" target="_blank" rel="noopener">
+                <h3 class="story-title">OpenAI thinks AI agents need to get simpler</h3>
+              </a>
+              <p class="excerpt">Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most </p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai" target="_blank" rel="noopener">
+                <h3 class="story-title">Photoshop and Lightroom will let you disable generative AI</h3>
+              </a>
+              <p class="excerpt">After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off "all generative AI features in</p>
+            </article></div>
+        </section>
+        <section class="source" id="siliconvalley">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#2e7d32">Silicon Valley News</h2>
+            <a class="source-link" href="../sources/siliconvalley.html">View all →</a>
+          </div>
+          
+          <div class="source-rule" style="background:#2e7d32"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://www.siliconvalley.com/2026/12/14/california-will-make-employers-say-when-ai-costs-workers-their-jobs-2/" target="_blank" rel="noopener">
+                <h3 class="story-title">California will make employers say when AI costs workers their jobs</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.siliconvalley.com/2026/12/10/nearly-half-of-bay-area-workers-worry-ai-could-cost-them-their-jobs-or-cut-their-hours/" target="_blank" rel="noopener">
+                <h3 class="story-title">The Bay Area is building AI. Workers here worry it could cost them their jobs</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.siliconvalley.com/2026/12/09/tech-mountain-view-property-loan-build-develop-economy-real-estate/" target="_blank" rel="noopener">
+                <h3 class="story-title">Lender seizes tech offices in Mountain View after foreclosure over failed loan</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.siliconvalley.com/2026/12/07/bank-san-jose-build-property-develop-real-estate-food-drink-economy/" target="_blank" rel="noopener">
+                <h3 class="story-title">Plans emerge for new credit union branch and retail site in San Jose</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.siliconvalley.com/2026/11/30/tech-mountain-view-property-office-build-nonprofit-develop-real-estate/" target="_blank" rel="noopener">
+                <h3 class="story-title">Building in foreclosed Mountain View tech campus lands religious nonprofit as buyer</h3>
+              </a>
+              
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.siliconvalley.com/2026/11/25/store-san-jose-valley-fair-property-shop-food-dine-retail-economy-jobs/" target="_blank" rel="noopener">
+                <h3 class="story-title">New merchants arrive at Valley Fair as San Jose mall preps for holidays</h3>
+              </a>
+              
+            </article></div>
+        </section>
+        <section class="source" id="hackernews">
+          <div class="source-header">
+            <h2 class="source-name" style="color:#ff6600">Hacker News</h2>
+            <a class="source-link" href="../sources/hackernews.html">View all →</a>
+          </div>
+          
+          <div class="source-rule" style="background:#ff6600"></div>
+          <div class="stories">
+            <article class="story">
+              <a class="story-link" href="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake" target="_blank" rel="noopener">
+                <h3 class="story-title">Bill C-22's passage is a generational mistake</h3>
+              </a>
+              <p class="excerpt">Comments</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://opencode.ai/changelog/v2.6.0" target="_blank" rel="noopener">
+                <h3 class="story-title">OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM</h3>
+              </a>
+              <p class="excerpt">Comments</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7" target="_blank" rel="noopener">
+                <h3 class="story-title">Mistral 5 Flash and Nano</h3>
+              </a>
+              <p class="excerpt">Comments</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://bloatberg.com/2026/12/17/spotify-shocked-to-learn-someone-else-distributing-music-without-paying-artists" target="_blank" rel="noopener">
+                <h3 class="story-title">Spotify Shocked to Learn Someone Else Distributing Music Without Paying Artists</h3>
+              </a>
+              <p class="excerpt">Comments</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener">
+                <h3 class="story-title">Claude Conjectures</h3>
+              </a>
+              <p class="excerpt">Comments</p>
+            </article>
+            <article class="story">
+              <a class="story-link" href="https://news.ycombinator.com/item?id=50936177" target="_blank" rel="noopener">
+                <h3 class="story-title">Ask HN: Google disabled my company's billing mail out of the blue</h3>
+              </a>
+              <p class="excerpt">Comments</p>
+            </article></div>
+        </section>
+
+  <footer class="footer">
+    Generated automatically on December 17, 2026 · Your Daily AI Briefing
+  </footer>
+</div>
+</body>
+</html>
